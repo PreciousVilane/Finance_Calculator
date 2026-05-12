@@ -4,17 +4,17 @@
 
 Finance Calculator is a beginner-friendly Python application that helps users perform two common financial calculations:
 
-1. Investment Calculator — Calculate returns using simple or compound interest.
-2. Bond Calculator — Calculate monthly home loan repayments.
-
-The program uses user input to perform accurate financial calculations and demonstrates the practical use of Python for real-world finance applications.
-
-This project is ideal for:
-
-Beginners learning Python
-Students practicing conditional statements and formulas
-Portfolio projects for junior developers
-Understanding financial calculations in programming
+  1. Investment Calculator — Calculate returns using simple or compound interest.
+  2. Bond Calculator — Calculate monthly home loan repayments.
+  
+  The program uses user input to perform accurate financial calculations and demonstrates the practical use of Python for real-world finance applications.
+  
+  This project is ideal for:
+  
+  Beginners learning Python
+  Students practicing conditional statements and formulas
+  Portfolio projects for junior developers
+  Understanding financial calculations in programming
 
 ## Features
 
